@@ -1,0 +1,447 @@
+We're walking through the federal health policy brief of these days, December 29th and 30th,
+2026.
+Right.
+And there is just a lot to get through today.
+There really is.
+I mean, imagine, you do a job, and the government officially runs a study and declares your
+physical labor is worth roughly $9.
+Okay.
+But because of a, you know, a technicality in how the paperwork is routed, you are
+only legally allowed to be paid $3.
+Yeah.
+Which is just wild.
+It is.
+Welcome to the Deep Dive.
+Today we're taking the sources you've shared with us to explore the incredibly contradictory
+mechanics of Puerto Rico's health care funding.
+Yeah.
+It's a system where, you know, billions of dollars are constantly in motion, but somehow
+the math on the ground almost never seems to add up.
+Exactly.
+Okay.
+Let's unpack this.
+To guide you through all of this today, we've got a clear roadmap of four key
+areas.
+Right.
+We've got a lot of ground to cover.
+We really do.
+So first, the latest bill addressing Puerto Rico's Medicaid cliff.
+Second, the potential new members for the local financial oversight and management
+board.
+Mm-hmm.
+Third, we'll examine the governor's new planned fatale dispensing fee and
+dig into that exact $9 versus $3 paradox I just mentioned.
+That part is especially frustrating for a lot of people.
+Oh, absolutely.
+And finally, we will explore some upcoming public comment deadlines you need to know
+about and why federal administrative bottlenecks actually impact your daily life.
+It's a complex landscape for sure.
+But you know, every single piece is connected.
+Yeah.
+The federal decisions dictate the local budgets, the local budgets constrain the oversight
+boards.
+And then those decisions determine what happens when a patient actually walks up to a pharmacy
+counter.
+So let's start with Congress and HR 2290.
+As of December 29th, this bill has passed both chambers of Congress.
+Right.
+It's enrolled in public.
+Yeah, enrolled in public, but it is just sitting there waiting on the president's
+signature.
+The way this bill is constructed is just a classic, almost comical example of how Washington
+works.
+Oh, it really is.
+Right.
+Like the legislative vehicle, the actual shell of the bill, is titled the World War
+II Women's Memorial Location Act.
+Yeah.
+But packed inside of it is the Health Care Extenders and Improvement Act.
+Which is a very common maneuver in Congress using an uncontroversial bill as a delivery
+mechanism for massive urgent policy.
+Definitely.
+And for Puerto Rico, the urgent policy in this package is the Medicaid cliff.
+Right.
+Just to give you some context, Puerto Rico operates with an enhanced federal Medicaid
+matching rate.
+Which is basically a temporary boost, right?
+Exactly.
+It's a temporary boost in the percentage the federal government pays for Medicaid
+on the island.
+And it is currently set to vanish on September 30th, 2027.
+Right.
+And if that rate expires, the drop-off in funding is so sudden and severe that
+everyone just calls it the cliff.
+Yeah, the cliff.
+So if this bill doesn't get signed, that September 2027 date stays locked in.
+So what does this new bill actually do to fix it?
+Well, it's interesting.
+Yeah.
+If signed, the bill extends that enhanced rate by exactly one quarter.
+It literally just crosses out September 30th and writes in December 31st.
+Right.
+Just a three-month bump.
+Yeah.
+And to fund the plan-vetail system for those three extra months, it injects
+roughly $956 million.
+Which, I mean, that is a substantial amount of money.
+But structurally, we have to look at what this actually accomplishes.
+Right.
+Because a three-month extension keeps the cliff firmly on the calendar.
+The underlying instability, you know, the fear of a massive funding collapse, that doesn't
+go away.
+No, it really doesn't.
+The anxiety just gets rescheduled from the fall to the winter.
+Yeah.
+It feels a bit like getting an eviction notice.
+And when you go to your landlord in a panic, they generously give you an extension
+of exactly three months.
+Right.
+And then they'll pack in your boxes and you're just doing it slightly later in the year.
+That's a perfect analogy.
+You haven't solved the housing crisis.
+You've just bought a tiny bit of time.
+Exactly.
+And Congress didn't just hand over that $956 million without strings either.
+There is an additional $75 million bonus attached to this bill.
+But it's conditional, right?
+Very conditional.
+To unlock it, the Secretary of Health and Human Services has to certify that
+Puerto Rico has established a physician payment floor of at least 75% of Medicare Part
+B.
+Okay.
+Just to ground us on the jargon here, when we say Medicare Part B, we're talking about
+the part of Medicare that covers outpatient medical services, like doctors' visits, right?
+Exactly, yeah.
+Congress is essentially trying to stop the hemorrhage of doctors leaving the island
+for the mainland.
+Right, the brain drain.
+Yeah.
+So by tying bonus money to a Medicare Part B benchmark, they are forcing the
+local system to guarantee physicians a baseline rate.
+That is somewhat comparable to stateside outpatient rates.
+Which makes sense.
+And the bill also introduces new limits on something called Medicaid spread pricing to
+improve pharmacy payment accuracy, plus some provisions covering pharmacist services.
+Right.
+Let's define spread pricing for a second, because this is going to be incredibly
+relevant later in the deep dive.
+Oh, absolutely.
+So the spread is the difference between what a middleman, a pharmacy benefit manager,
+charges the state for a drug and what they actually pay the local pharmacy.
+The middleman basically pockets that spread as profit.
+Precisely.
+And Congress is trying to limit how much of that Medicaid money gets absorbed by those
+middlemen before it reaches the actual providers.
+Right.
+But remember, as of our sources from December 29th, the White House hasn't announced
+a signature.
+Yeah, none of this is law yet.
+Exactly.
+The entire system is basically operating in a state of suspended animation.
+Which brings us to the very people who have to build budgets while hanging in
+that suspended animation.
+Right.
+The local board.
+Yeah.
+If the federal government is playing hot potato with a fiscal cliff, there is a local body
+responsible for catching it and certifying the budgets.
+That is the financial oversight and management board, often referred to as the junta de control
+fiscal.
+And if you are watching how power flows on the island, this board is currently facing
+a really significant shift.
+According to press reports from late December, President Trump is poised to fill three
+existing vacancies on the board.
+Yeah.
+And we should be incredibly clear here.
+As of the 29th, the White House hasn't officially announced this.
+And the board's site still lists its current four members.
+Right.
+It's just reporting right now.
+Exactly.
+But the press reporting points to one potential appointee who brings a very specific background
+to this financial puzzle.
+And that is Dr. Leonardo Valentino.
+Yeah.
+His background is super interesting for this role.
+It is.
+He's a Puerto Rican physician, a board certified vascular and interventional radiologist,
+an attorney and the president of professional hospital Guainabo.
+Telemundo, Puerto Rico reports he would be filling the seat reserved for an island resident.
+What's fascinating here is that Dr. Valentino is also highly engaged in public discourse
+on these exact issues.
+Oh, right.
+Didn't he have a show?
+He does.
+Yeah.
+He hosts a podcast discussing federal health decisions and Puerto Rico's Medicaid crisis.
+So he intimately understands the clinical realities.
+Right.
+Well, the board itself just issued a December report warning that without federal law changes,
+the island's federal Medicaid funding is going to plummet.
+Oh, we're talking massive drops, right?
+Huge.
+From $4.2 billion in fiscal year 2027 down to $1.6 billion in 2028 and to a mere half
+a billion by 2029.
+See, wait, I have to push back here.
+If we put a physician and hospital president on a fiscal control board, how might his
+on-the-ground health care reality intersect with the board's mandate to manage a shrinking
+$4.2 billion budget?
+It's the central tension of his potential appointment, honestly.
+Right.
+I mean, how does someone objectively cut billions from a system when his own industry
+takes the hit?
+Well, as a hospital president, he knows exactly what happens to patient care when
+a budget is slashed.
+He knows the human cost of underfunding.
+Yeah.
+But as a board member, his legal mandate would be ruthless fiscal responsibility.
+He would be required to balance the books regardless of the clinical fallout.
+So the question really is which hat he wears when it's time to vote.
+Exactly.
+Yeah.
+We haven't seen public statements from him detailing how he would balance the board's
+fiscal mandate with the realities of the Medicaid cliff.
+It really remains to be seen if his on-the-ground perspective would lead the board to protect
+health care spending or if the math will simply force his hand.
+Well, if the oversight board is forced to manage a shrinking pie from the top,
+that pressure inevitably rolls downhill.
+It always does.
+Yeah.
+And the place where providers and patients feel that pinch most acutely is at the community
+pharmacy counter.
+Let's look at what is happening with the planned vital dispensing fee because, I mean,
+this is where the policy gets wild.
+This is the perfect intersection of macro-level budgeting and micro-level reality.
+Yeah.
+Now, the dispensing fee is the amount a pharmacy has paid purely for the professional
+act of filling a prescription, counseling the patient and, you know, managing the paperwork.
+Right.
+So it's completely separate from the actual cost of the drug itself.
+Completely separate.
+Okay.
+So on December 27th, the governor announced a fee increase for community pharmacies participating
+in planned vital, which is Puerto Rico's Medicaid managed care system.
+Effect of February 1st, 2027, that dispensing fee will go from $2.50 to $3 per prescription.
+The health secretary stated this was funded by forcing the pharmacy benefit manager to
+actually comply with its contract, finding savings there.
+Now, a $0.50 raise might sound trivial, but mathematically, it's a 20% increase.
+Right.
+What is truly staggering, though, is that according to the announcement, this is the
+first time this fee has been revised since 1993.
+1993.
+I mean, think about inflation since 1993.
+A 50 cent raise after 34 years is practically a rounding error.
+It really is.
+And this is where we have to look at the political context.
+The governor's announcement technically fulfills the campaign promised to raise the fee.
+But if you look at the 2024 new progressive party platform, this $3 reality falls vastly
+short of what they actually outlined.
+Yeah, because the party's platform stated they would seek a reasonable fee that reflects
+actual costs.
+Right.
+And to define reasonable, they explicitly pointed to state Medicaid dispensing fees on the mainland.
+They cited states like Illinois and Missouri, which pay $8.85.
+They cited Alaska, which pays over $21, and they noted the national median was close
+to $11.
+So they point the voters to an $11 median and then deliver $3.
+But the platform also explicitly promised to commission a study to determine what the
+reasonable cost of a dispensing fee should be.
+In order to do justice to pharmacies.
+Which is a great promise, but...
+But our sources show that as of the government's own October 2026 report to Congress, no such
+study has been made public.
+We can't find any record of a request for proposals from ACES, Puerto Rico's Health
+Insurance Administration, to even conduct one.
+The October report just vaguely claims they are evaluating if fees are adequate and
+might potentially use studies.
+And this lack of a formal cost study is what creates the massive glaring paradox in the
+system.
+Oh, completely.
+Because while Plan Vitell pays community pharmacies $3, the federal government has
+already evaluated this and established a vastly different number.
+Right.
+And this is the part that completely broke my brain.
+Back in December 2023, the Centers for Medicare and Medicaid Services approved a rate
+for Puerto Rico for all fee-for-service drugs.
+The professional dispensing fee they approved was $8.96.
+Correct.
+The government's own approved fee-for-service rate is almost $9.
+But because the Medicaid population in Puerto Rico is entirely under the managed care umbrella
+of Plan Vitell, the community pharmacies are locked into that $3 rate.
+Okay, but if the government itself approved a dispensing rate of $8.96 for fee-for-service,
+how is it justifiable that a community pharmacy gets only $3 for the exact same
+physical act of dispensing a pill under managed care?
+It's the same pill, the same paperwork.
+Right.
+What is the functional difference?
+The difference lies entirely in the structure of the payment model.
+Okay.
+In a fee-for-service model, the government pays the provider directly based on an established
+regulated rate of actual costs.
+Right.
+But in managed care, the state hands a giant lump sum of money to a middleman, the
+pharmacy benefit manager or PDM.
+Ah, the middleman again.
+That PDM's entire business model relies on negotiating reimbursement rates down to the
+absolute floor.
+The less they pay the community pharmacy, the more of that lump sum they keep.
+Wow.
+So the $8.96 represents what the government thinks the service costs.
+The $3 represents what a middleman can force a local pharmacy to accept in a captive
+market.
+That is wild.
+And that discrepancy becomes even more intense when you compare traditional community
+pharmacies to other entities on the island, specifically the Section 330 Health Centers.
+Yeah, that's a whole other layer.
+We really need to lay out the financial advantages these clinics have because they
+are operating in an entirely different financial universe.
+They really are.
+Section 330 Health Centers are community-based clinics that receive massive federal grants
+to provide care to underserved populations.
+And because they have that 330 designation, they get access to the 340B Drug Discount
+Program.
+The Government Accountability Office estimates that the 340B program allows these centers
+to purchase drugs at a discount of 20% to 50% off the standard cost.
+Okay, let me use an analogy here to see if I've got this right.
+Go for it.
+Essentially, these 330 centers are allowed to buy their ingredients at steep wholesale
+prices.
+But when they sell the meal to the public system, they are charging premium
+restaurant prices, plus they get a federal grant just to keep the lights on.
+Yes.
+Meanwhile, the community pharmacy across the street has to pay full retail for their
+ingredients and is strictly capped on what they can charge.
+That is a very accurate way to visualize it.
+The arbitrage is just massive.
+It sounds like it.
+During a Senate Health Commission hearing back in March, 2026, the Health Department noted
+that Puerto Rico actually gives preferential terms to these centers.
+Really?
+Yeah.
+For HIV drugs, the public system pays up to almost three times more per dispensing
+at a 330 center than it does at a traditional pharmacy.
+And the funding layers keep stacking, too.
+In 2025, Puerto Rico's 21 health center grantees received about $105 million in Section
+330 federal grants.
+On top of that, they receive another $90 to $115 million through mechanisms known
+as wrap-out funds.
+And wrap-out funds are a crucial mechanism to understand here.
+Because Medicaid managed care pays such low rates, federal law requires states
+to wrap around those payments for these specific health centers.
+So they literally make up the difference.
+Exactly.
+They make a difference to ensure their costs are fully covered.
+It's a supplemental safety net that traditional community pharmacies simply do not have
+access to.
+Wow.
+And when you look at the aggregate financial health of these centers, the impact
+of buying cheap, billing high, and getting wrap-out funds is undeniable.
+The numbers are pretty clear.
+IRS filings show that the 20 centers with available data reported more than
+a billion dollars in combined revenue.
+A billion.
+A billion.
+And they're operating margins.
+In Puerto Rico, these federally funded health centers ran a combined operating
+margin of 7.2 percent.
+The nationwide average for these centers is just 1.1 percent.
+Now to be fair to the centers, their association argues that these 340B
+savings are reinvested directly into patient services, which furthers their
+objective of treating underserved communities.
+Sure, which is the whole point of the program.
+Right.
+However, the health department itself expressed deep concern about a
+lack of oversight.
+The 340B statute doesn't actually require the savings to be spent on direct
+patient care.
+Oh, really?
+Yeah.
+There is no obligation to reinvest the specific income generated by the
+drug discounts.
+And there are no required financial reports detailing exactly how those
+specific arbitrage funds are used.
+Okay.
+So let me get this straight.
+You have 340B clinics pulling a 7.2 percent margin with federal grants,
+wrap-out funds, and discounted drugs, while a traditional community
+pharmacy gets a 50-cent raise after 34 years and is told to survive on
+$3.
+It is two completely different realities operating within the exact same
+health care ecosystem.
+It's just staggering.
+While those local fees are locked in for February, the federal rules that
+shape this entire environment are constantly shifting.
+Always.
+Which brings us to our final area, public comment, deadlines, and
+administrative reviews.
+Because if you want to know how the rules of the game change, you have
+to watch the federal bureaucracy.
+Absolutely.
+Federal health policy isn't static.
+It is constantly being revised by agencies, and they are legally
+required to open windows for public input.
+And right now, there is a looming deadline you should be aware of.
+On January 11th, 2027, the first of 12 open comment windows will
+close for the CMS care deregulation proposal.
+So this is coming from the Centers for Medicare and Medicaid
+Services.
+When we talk about deregulation in this context, we're really
+talking about stripping away certain administrative burdens or
+paperwork requirements.
+Exactly.
+For a patient or provider, this could mean faster approvals and
+less red tape, but it also means deciding which oversight rules
+we are actually comfortable living without.
+Right.
+It's always a trade-off.
+And beyond open public comments, you have to look at the
+bottlenecks.
+Right now, there are nine separate regulatory items from
+CMS currently sitting under review at the Office of Information
+and Regulatory Affairs, or OIRA.
+And OIRA is basically the ultimate show point in the
+White House.
+Oh, 100%.
+Before a major federal regulation could go into effect,
+OIRA has to review its economic impact.
+And one of the items just sitting there is a final rule
+concerning prior authorization for drugs.
+Which is a massive deal.
+Yeah.
+Prior authorization is the process where a doctor has to
+get explicit approval from an insurance company before they
+will cover a specific medication.
+Ugh, the worst.
+It is historically one of the biggest administrative
+hurdles in healthcare.
+Right.
+So when a rule about prior authorization gets stuck at
+OIRA, it means patients waiting on lifesaving drugs
+are still dealing with old red tape, simply because
+a spreadsheet in Washington has been balanced and signed off
+on you.
+It's frustrating.
+Mm-hmm.
+Administrative delays at the federal level effectively
+freeze healthcare reforms on the ground.
+Yeah.
+If we step back and look at everything we've unpacked
+today, the through line is just stark.
+Puerto Rico's entire Medicaid funding apparatus is
+holding its breath for a presidential signature on a
+three-month extension.
+Right.
+Meanwhile, the local system is heavily fragmented,
+leaving the fundamental question of what constitutes
+a reasonable dispensing fee entirely unanswered for the
+community pharmacies trying to keep their doors open.
+If a system is designed where one type of clinic operates
+at a 7.2% margin, thanks to federal discounts, while a
+community pharmacy across the street waits 34 years
+for a 50-cent raise, who is the system actually
+built to protect?
+Stay tuned for the healthcare paradox.
+Find us on Spotify, Apple Podcasts, Amazon Music,
+iHeartRadio, and YouTube.
+Wherever you get your podcasts, the healthcare paradox
+starts now.
