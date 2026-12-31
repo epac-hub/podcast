@@ -1,0 +1,173 @@
+This is an emergency episode on ASIS's notice of intent to award Plan Vitao's new PBM contract.
+Yes, and for this deep dive, we are relying solely on the public brief, version 4, and the source
+detailing table 2 and the pharmacy view.
+We are keeping a strictly news-like analytical focus here. This is exclusively about Puerto
+Rico public policy based on those exact documents.
+Exactly. No outside sources, you know, just what is on the pages.
+Right. And for crucial context, you need to know early on that ASIS's December 29, 2026
+notice under RFP number 2026-003 is merely a notice of intent to award.
+Yeah, it is not the final contract.
+I mean, procedurally, what does it mean that this is just a notice of intent rather than
+a finalized contract?
+Like, how does that set up the timeline we are going to look at?
+Well, it just means the terms are not binding yet.
+The government signaled its decision on the bid, but the final contract is not executed.
+Okay, so work cannot begin yet.
+Right, exactly.
+So looking at the award briefly, the ACES board chose MC21 for a combined contract.
+And that encompasses both pharmacy benefit manager and rebate aggregator services, right?
+I saw that on pages 19 and 20.
+Yes, a combined contract.
+And the intended term runs from January 1, 2027 to December 31, 2029 with options
+to extend through 2031, which is on page 3.
+So when you map out those dates, you can see how this intended term overlaps with incoming
+federal legislation.
+Yeah, it creates a very clear causal link to section 113.
+I think we need to get straight to that central message, you know, the exact rule
+in the math.
+Definitely.
+So under section 113, contracts that take effect 18 months or more after enactment.
+In practice, contracts starting July 1, 2028 or later must pay pharmacies NADAC for
+ingredient costs plus a professional dispensing fee equal to the state's fee-for-service
+fee passed through in full.
+And that is Social Security Act section 1927, E-bracket 6, Bracket A, Bracket I.
+Yes, exactly.
+So to look at the math for Puerto Rico, that fee is $8.96.
+Right.
+And then you look at Plan VTEL's $3 community pharmacy fee from February 1, 2027.
+And that falls $5.96 short of that standard.
+That is a very specific gap of $5.96.
+It is.
+But I need to be clear here, CMS still has to say how it applies to a PBM that ASIS contracts
+directly.
+Right.
+So we are not stating a legal conclusion that the rule already applies to this award
+today?
+No, absolutely not.
+Okay, so let's look at the document analysis because NADAC appears nowhere in the ASIS
+notice.
+Right.
+It is not in the text.
+But on page 16 and table 2, MC21 said they, quote, could rework guarantees
+if ASIS raises fees.
+And table 2 also had a warning about pharmacy pushback, right?
+It did.
+But the warning regarding pharmacy pushback came from Abarca.
+It was not MC21's warning.
+Got it.
+That distinction is important.
+But wait, I want to press you on an internal discrepancy in the documents.
+Okay, sure.
+The repricing shows dispensing fees about $12.8 million below current fees for MC21
+on page 18.
+Right.
+It does show that.
+That $12.8 million reduction appear in the repricing tables if ASIS explicitly excluded
+dispensing fees from the analysis as a policy determination on page 16.
+Well the notice simply does not say that this reduction was approved or adopted.
+It is just sitting there in the math.
+Yeah.
+Exactly.
+The policy determination excluded it, but the table shows the math.
+But again, if you compare the $8.96 fee with the $3.00 fee, the gap is $5.96.
+Which makes the exact timeline of the federal legislation really central to all of this.
+It does.
+And regarding the signing of HR2290, the House Energy and Commerce Committee announced the
+signing on December 29th, 2026.
+Right.
+And then the White House listed it on December 30th, 2026.
+Yes.
+But the exact enactment date isn't on the official record yet.
+Which matters because of the trigger, right?
+Exactly.
+The trigger in section 113' Bracket B, Bracket 3 applies to contracts, quote,
+but have an effective date beginning on or after the date that is 18 months after the date
+of enactment.
+So, in practice, any contract starting July 1st, 2028 or later is covered.
+Right.
+But it is not automatic for earlier contracts.
+Got it.
+And what about jurisdiction?
+Does this cover Puerto Rico specifically?
+Well, Puerto Rico is included in the Social Security Act definition of state under section
+1101A1.
+And looking at the enrolled text of section 113, it has no territory exception.
+Right.
+It doesn't.
+But like we said earlier, whether section 113 reaches a PBM that ACES contracts directly
+is still an open question for CMS.
+Okay.
+So, just to help visualize how these formulas change things, can we walk through a hypothetical
+illustration?
+We can, but you must keep in mind these assumptions are not verified.
+This is strictly hypothetical.
+Understood.
+So, for a drug with an average wholesale price of $500, one formula yields $433.
+Okay.
+$433.
+But an unverified NAIDAC assumption plus the $3 fee yields $401.50.
+Right.
+But that same unverified NAIDAC assumption plus the $8.96 fee yields $407.46.
+So you are comparing $433 versus $401.50 versus $407.46.
+Exactly.
+Just to illustrate the mechanics.
+Right.
+Taking that arithmetic, how are community pharmacies reacting?
+Because there is a lot of pharmacy pressure here.
+There is.
+And to quote the advocacy language exactly once explicitly credited to community pharmacies
+and their advocates, they call PBMs pharmacy benefit manipulators, bloodsuckers and leeches
+that keep the profits for themselves, and say, patience over PBMs.
+And to be clear, those are their words that is not a finding in the brief.
+No.
+It is not a finding.
+Right.
+It is their advocacy language.
+Right.
+Back to the math, it really comes down to the $3 versus the $8.96.
+It does.
+And per pages 15 and 17 of the notice, network pricing drives the aggregate program cost.
+And MC21's lowest projected cost assumes the PBM negotiates and manages pharmacy rates
+subject to ACES approval.
+Right.
+So logically, savings would come in part from tighter pharmacy rates and pharmacies
+will push back.
+Okay.
+But we are not speculating beyond the sources there?
+No.
+We are just looking at table two.
+And MC21 called the ACES MACLIS the most aggressive in the market.
+The actual pushback warning we need to reiterate was abarcus.
+Yes.
+The warning was abarcus, but hitting the money directly, receiving $3 instead of $8.96 puts
+community pharmacies sustainability at risk.
+I have to ask you, based strictly on the documents projected savings, how can tighter
+negotiated pharmacy rates mathematically coexist with a $5.96 shortfall without jeopardizing
+local access?
+Well, the sources simply don't explain how they coexist.
+Right.
+The math is just the math.
+Yes.
+Exactly.
+So before we get to our closing questions, I will just repeat the core numbers for you
+one more time.
+Yes.
+The fee for service is $8.96.
+And Plamvital's community pharmacy fee is $3 from February 1st, 2027.
+Meaning the gap is $5.96.
+Right.
+And community pharmacies can ask to be paid the dispensing fee section 113 requires
+undercovered contracts equal to fee for service.
+Which leaves us with a few unanswered questions today.
+Right.
+Three open questions.
+First, to the administration acess, will the final MC21 contract require NADAC-based
+ingredient cost and the fee for service dispensing fee that HR2290 sets and when?
+Second, to Puerto Rico's legislature and Congress, who makes sure Puerto Rico's
+PBM contract aligns with HR2290 before the 18 month trigger.
+And third, to community pharmacies, patients and the public.
+Will community pharmacies ask assess to pay the HR2290 dispensing fee equal to the fee
+for service fee so patients can keep getting their medicines at their local pharmacy?
+Keep listening to the healthcare paradox.
+Find us on Spotify, Apple Podcasts, Amazon Music, iHeart Radio and YouTube.
+Before you get your podcasts, the healthcare paradox starts now.
