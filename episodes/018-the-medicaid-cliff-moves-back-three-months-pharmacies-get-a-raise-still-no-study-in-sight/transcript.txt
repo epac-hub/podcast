@@ -1,0 +1,199 @@
+Welcome in, everyone. Today, we are walking through the federal health policy brief for December 29 and 30, 2026.
+Going to be here.
+And we really want to track the whole life cycle of health care policy today.
+So, we're taking you from a freshly signed federal law in Washington, right down through the regulatory pipelines,
+and eventually we're landing on local Medicaid implementation and physical oversight in Puerto Rico.
+Yeah, and my goal today is just to synthesize these updates objectively.
+We want to focus strictly on the facts, no speculation.
+Exactly.
+Just keeping it entirely to what we know for sure.
+Because it's important to understand how these federal directives actually translate on the ground.
+Okay, let's unpack this.
+We need to start at the top of the federal policy chain with legislation that literally just crossed the finish line.
+Right, the new law.
+Yeah, so according to a White House statement from December 30, 2026, HR 2290 was signed into law.
+Which is a very significant step.
+Definitely.
+And for you listening, what this does is it extends Puerto Rico's enhanced federal medical assistance percentage,
+or, you know, FMAP.
+Right, the FMAP extension.
+It extends it out to December 31, 2027.
+So, basically, this moves Puerto Rico's Medicaid cliff from September 30, 2027 to December 31, 2027.
+Yeah, that three-month shift is crucial.
+It really is.
+It's kind of like granting a complex system a necessary but, you know, temporary breathing period to just align its budget.
+That's a great analogy.
+But there are also some very specific pharmacy-related sections in this law, right?
+There are.
+Two in particular stand out.
+First, there's section 113.
+Okay, and what does that one do?
+Well, section 113 addresses Medicaid payments to pharmacies.
+Specifically, it targets what's known as spread pricing.
+Right, which has been a major point of contention.
+Exactly.
+And then there's section 217, which covers Medicare Part B coverage of pharmacist services.
+Okay, so pharmacists getting covered for clinical services under Part B, that sounds like a lot of movement.
+It is.
+What's fascinating here is that the law is signed, right?
+But the actual impact relies entirely on what happens next.
+Wait, so the law being signed doesn't just automatically change things for these pharmacies tomorrow?
+No, not at all.
+The key takeaway here is that we have to watch for CMS implementation.
+The Centers for Medicare and Medicaid Services.
+Exactly.
+Until CMS actually explains how they will implement section 113 and section 217, the real-world effect is essentially on hold.
+So, we're waiting on the agency to write the rules, which naturally brings us to the regulatory waiting room, the Office of Information and Regulatory Affairs, or OIRA.
+Right, OIRA, the gatekeeper for all these federal rules.
+Yeah.
+So, moving from the signed laws, we have rules sitting inside OIRA right now.
+And looking at the brief, there are actually nine CMS items currently under review.
+Nine is a pretty active pipeline.
+Yeah, and some big ones too.
+There's the Drug Prior Authorization Rule, which is CMS-0062.
+That's this one a lot of providers are watching.
+Oh, absolutely.
+And then we have the CY 2028 Medicare Advantage Advance Notice, plus CMS-2450, which focuses on Medicaid and chip managed care.
+All of which are sitting behind closed doors right now.
+So, what does this all mean?
+Like, if I'm a healthcare provider and I see these rules sitting at OIRA, should I be changing my practices today to get ready?
+I wouldn't recommend that.
+You see, the text of these rules is not public during this phase.
+Really?
+So, it's a total black box?
+Essentially, yes.
+There is absolutely no change to Drug Prior Authorizations until CMS actually publishes the final rule.
+Okay.
+So, hold your horses until the rule is actually out.
+Precisely.
+And regarding that CY 2028 Emmy Advance Notice you mentioned, it's worth noting there are no EO 12866 meetings listed for it.
+What is that signify in practical terms?
+It just means no external meetings are scheduled or held for it at this moment.
+It's just sitting in review.
+Got it.
+But, you know, while OIRA reviews are closed door, the public does have an active voice in other areas.
+Yeah, that leads us to the open comment windows.
+This is where stakeholders can actually weigh in.
+And there were some really pressing deadlines here, aren't there?
+Very pressing.
+The most immediate deadline is for CMS-3484-P.
+That's the CARE D Regulation Proposed Rule.
+And that window closes on January 11th, 2027.
+January 11th.
+I mean, that is a really tight turnaround for anyone listening.
+It is.
+You're talking about a mid-January deadline, which gives stakeholders very little time to finalize their data and public feedback right after the winter holidays.
+It definitely puts the pressure on.
+And it doesn't stop there.
+There are two more that close right after on January 19th, 2027.
+Okay, what do those do?
+First is CMS-6098-P, which is the Crush Program Integrity Rule.
+Right.
+And the second one closing on January 19th is CMS-4214-P2.
+That one covers the CY-2028MA Part D and PACE Proposed Rule.
+Wow, okay.
+So January is a very busy month for public comments.
+I know the brief mentioned some later windows open as well, but those January ones are the immediate fires to put out.
+Exactly.
+We won't linger on the later ones, but stakeholders need to prioritize those January dates.
+So federal Medicaid rules like that, Managed Care Rule we mentioned earlier, they eventually trickle down to local managed care decisions, right?
+They do.
+Yes.
+It's a direct pipeline.
+Which leads us directly into Puerto Rico's recent Plan Vital announcement.
+Right, the local Medicaid program.
+Yeah, so on December 27th, 2026, there was an announcement that the Plan Vital dispensing fee for community pharmacies is going to rise.
+Right, moving from $2.50 to $3 per prescription.
+And that takes effect on February 1st, 2027.
+But looking at this objectively, this falls short of the governor's campaign pledge, doesn't it?
+It does.
+If you look at the PNP 2024 platform, they promised a quote, reasonable fee that would reflect real costs.
+Real costs of dispensing the medication.
+Exactly.
+And that platform actually noted a median near $11.
+That is a stark difference from $3.
+It is.
+The platform also pledged a study to determine what that reasonable fee should be.
+But based on the brief, there is no public sign that this study was ever commissioned, let alone published.
+Right.
+Right.
+The existence of that study is simply not verified.
+Not verified at all.
+And just to stick strictly to the facts here, the formal approving instrument for this specific fee increase is also not published or verified.
+Correct?
+That is correct.
+We don't have that official documentation verified publicly.
+Here's where it gets really interesting.
+If we look at Puerto Rico's own fee-for-service state plan fee, it sits at $8.96.
+That's the state plan benchmark, yes.
+So how do these two parallel systems operate with such incredibly different baseline metrics?
+You have $3 in managed care and $8.96 in fee-for-service.
+Well, often the discussion around these lower fees brings up 340B discounts.
+Right, the drug discount program.
+Yeah.
+And just to use the GAO's figure here, HRSA estimates those 340B discounts at 20 to 50%.
+So the idea is that the discounted drug costs might offset the low dispensing fee.
+That is the argument sometimes made, yes.
+But if we connect this to the bigger picture, we keep running into a wall.
+What kind of wall?
+Without the published justification document or the verified approving instrument, the actual
+mechanics of how this new fee will be distributed remain entirely unresolved.
+Unresolved.
+That's the perfect word for it.
+It's just a lot of moving parts with no clear public blueprint.
+Exactly.
+And of course, to pay for these state health plans and manage these dispensing fees,
+a budget actually has to be approved.
+Which is where the fiscal oversight comes in.
+Right, leading us naturally to the financial oversight and management board or the FOMB
+in Puerto Rico.
+And there's some interesting reports regarding the board right now.
+Yes, there are reports of new members joining the FOMB, but we need to strictly emphasize
+that these are just press reports right now.
+Right, these appointments are not official.
+Not official at all.
+The White House has an issued an announcement and if you go to the FOMB website, it remains
+totally unchanged.
+That's a critical distinction to make.
+For sure.
+But can you remind our listeners why this board matters so much to the everyday
+health care landscape we've been discussed there?
+Absolutely.
+The board's role is foundational.
+They approve Puerto Rico's fiscal plans and budgets.
+Right.
+And those budgets ultimately frame the commonwealth funds that support programs like Plan Vitao.
+So their composition and decisions directly impact health care funding.
+It all trickles down.
+Okay, to wrap up our deep dive today, let's hit a couple of brief ground level updates
+on public health and legislative movement on the island.
+Sounds good.
+First, the Puerto Rico Department of Health issued an influenza alert on December 30, 2026.
+Yes, they are strongly urging vaccination right now amid a rise in cases.
+Definitely something for folks locally to take seriously.
+And on the legislative front.
+Well, looking at the local legislature, there is no new health measure movement showing
+after December 28, 2026.
+So things are quiet on the legislative floor for the moment.
+It appears so.
+Yes.
+Well, we've covered a lot of ground.
+From the federal stroke of a pen on HR 2290 extending the funding cliff down through the
+regulatory pipelines and right to the local pharmacy counter.
+It really shows that the policy landscape is in active motion.
+It is.
+But as we've seen, it requires strict attention to the implementation details because the
+headlines don't always match the immediate reality on the ground.
+Exactly.
+Well, before we go, I want to leave you, our listeners, with three open questions
+to think about.
+To the administration.
+When will CMS explain how it will implement Section 113 and Section 217 of HR 2290?
+And what do those provisions mean for Plan Vitell and Puerto Rico's community pharmacies?
+To the legislature.
+What will you do before 1231, 2027 when Puerto Rico's enhanced F map under HR 2290
+is now set to end?
+To Plan Vitell beneficiaries and the general public.
+With community pharmacies dispensing fee changing on February 1st, 2027.
+How do you want the government to show whether that fee covers the real cost of dispensing?
+Keep listening to the healthcare paradox.
