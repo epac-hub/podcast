@@ -1,0 +1,23 @@
+{
+  "episode": "019-pharmacy-benefit-manipulators-the-savings-are-real-your-pharmacy-is-paying-for-them",
+  "video": "promo/ep19-full.mp4",
+  "thumbnail": "promo/ep19-thumb.jpg",
+  "thumbnail_url": "https://raw.githubusercontent.com/epac-hub/podcast/main/promo/ep19-thumb.jpg",
+  "title": "Pharmacy Benefit Manipulators: The Savings Are Real. Your Pharmacy Is Paying for Them.",
+  "description": "On 12-29-2026, Puerto Rico's health insurance administration (ASES) issued a notice of intent to award Plan Vital's new pharmacy benefit manager (PBM) and rebate contract to MC-21, LLC. The proposed term runs 01-01-2027 to 12-31-2029, with options through 12-31-2031. It is not final: it depends on signing the contract, and losing bidders have 20 days to seek review.\n\n- What community pharmacies call PBMs: \"Pharmacy Benefit Manipulators.\"\n- The money: Plan Vital pays pharmacies a $3.00 dispensing fee (from 02-01-2027), against the $8.96 fee-for-service fee in Puerto Rico's Medicaid State Plan, a $5.96 gap per prescription.\n- H.R. 2290, Sec. 113: requires state-MCO contracts to pay pharmacies NADAC plus a dispensing fee equal to the fee-for-service fee, for contracts that take effect 18 months or more after enactment. Our working estimate is July 1, 2028.\n- ASES excluded a $12.8 million dispensing-fee repricing from scoring as a policy decision, and the notice does not approve it.\n- MC-21's lowest projected cost rests on a model where the PBM manages pharmacy rates. A rival bidder, Abarca, warned of pharmacy pushback.\n\nSources: ASES, Notice of Intent to Award, RFP 2026-003 (PBM & RA), 12-29-2026: https://www.ases.pr.gov/contratacion-gubernamental. H.R. 2290: https://www.congress.gov/bill/119th-congress/house-bill/2290\n\nThe Healthcare Paradox — new episodes every week.\n• Site: https://thehealthcareparadox.com\n• Spotify: https://open.spotify.com/show/7K7Ub2NPG2Km4aGw0C25eN\n• Apple Podcasts: https://podcasts.apple.com/us/podcast/the-healthcare-paradox/id6806405453\n• Amazon Music: https://music.amazon.com/podcasts/b04ac0eb-1742-4710-b1f9-e9ab3c585f79\n• iHeartRadio: https://www.iheart.com/podcast/343036242/\n• Pandora: https://www.pandora.com/podcast/the-healthcare-paradox/PC:1001121395\n\nThe federal data behind this show is browsable in the CMS Console (https://healthconsole.org).\n\nMusic: \"News Theme\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.",
+  "tags": [
+    "The Healthcare Paradox",
+    "Puerto Rico",
+    "healthcare policy",
+    "Medicare Advantage",
+    "Medicaid",
+    "CMS",
+    "HHS",
+    "podcast"
+  ],
+  "categoryId": "25",
+  "privacyStatus": "public",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "playlist_id": "PLcYq_st79K6M"
+}
