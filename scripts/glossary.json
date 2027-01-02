@@ -221,6 +221,26 @@
       "\\bATAR (\\d{3,4})\\b",
       "H.R. \\1",
       "i"
+    ],
+    [
+      "\\bAccentra\\b",
+      "Acentra",
+      ""
+    ],
+    [
+      "\\bGerstorf\\b",
+      "Gerstorff",
+      ""
+    ],
+    [
+      "\\bHeafy\\b",
+      "Heaphy",
+      ""
+    ],
+    [
+      "\\bMonat Health\\b",
+      "Manatt Health",
+      ""
     ]
   ]
 }

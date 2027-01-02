@@ -1,125 +1,303 @@
-Imagine a pending financial cliff, one that could reduce health care funding for an entire
-territory, and the entity positioned to officially recommend a solution is, well, the 17-member
-advisory board.
-Right, and six of those seats are about to open up.
-Exactly.
-So our mission today for this deep dive is to understand why the MACPAC board matters
-for Medicaid and for Puerto Rico, and why an upcoming January 28, 2027 nomination deadline
-is critical for you to know about.
-Yeah, it's definitely something you want to monitor.
-Okay, let's unpack this.
-Our sources today include a verified public policy document prepared on January 2, 2027,
-the Social Security Act, some recent MACPAC reports, and a recent Federal Register
-notice.
-But to really understand how policy shifts actually happen, it helps to look at the
-mechanics of these advisory boards.
-It's important to take a calm, analytical look at their structure because that reveals
-exactly how recommendations are formulated, debated, and eventually delivered to lawmakers.
-Right, so let's start with the entity at the center of this, which is MACPAC.
-Or the Medicaid and CHIP Payment and Access Commission.
-Yeah, that one.
-So Congress created it back in 2009 under the CHIPRA law, and it operates as a nonpartisan
-legislative branch agency, right?
-Correct.
-Its mandate is pretty clear.
-It advises Congress, the HHS Secretary, and the states on Medicaid and CHIP policies.
-But, and this is a big but, there's a distinct statutory limit here.
-Right.
-MACPAC advises.
-It does not direct CMS.
-The HHS Secretary retains the ultimate authority.
-So they can draw the map, but they don't actually drive the car.
-How does their advice carry weight if they can't force action?
-Well, it comes down to the statutory requirement for consultation.
-They have to consult with states and evaluate budget consequences before they propose things.
-Okay.
-And their formal advice is structured on the public record.
-They can't mandate changes, so their influence relies entirely on how they deliver
-those public recommendations.
-So what does this all mean if their recommendations are just advice?
-Why does a member-by-member recorded vote matter so much?
-What's fascinating here is that the recorded vote puts each commissioner's position firmly
-on the public record.
-Oh, I see.
-Yeah, it creates accountability.
-For their annual report, which is due March 15th, they have to publish a member-by-member
-recorded vote for each recommendation.
-It formalizes their stance to Congress.
-Which means lawmakers have to either act on it or consciously ignore it.
-Now, we can actually see this in their track record.
-Look at the enacted CHIP funding examples.
-A recommendation they made became the 2015 law, and a later one was renewed under Public
-Law 115-120.
-Right.
-Congress uses their blueprint.
-And for CMS-directed stuff, MACPAC's own account lists an access monitoring
-package as partially implemented in a May 10, 2024 CMS rule.
-Yeah, that track record shows how formalizing a stance really moves the needle.
-If a formal recorded vote is what drives policy changes, then exactly who casts those
-votes is paramount.
-Oh, completely.
-The board has 17 members.
-They are appointed by the Comptroller General, who is the head of the GAO, and they serve
-three-year staggered terms.
-And right now, six of those terms are ending in April 2027.
-Right.
-And one of those expiring terms is held by a registered pharmacist.
-But the statute actually restricts the board's makeup.
-Health care providers cannot form a majority.
-Right.
-And if they did, the advice might skew too heavily toward payment rates instead of, you
-know, patient access or state budgets.
-If you can't have a provider majority, who else has to be in the room?
-Well, the statute requires direct enrollees or caregivers of enrollees.
-It also requires state agency representatives, and there has to be a broad geographic and
-professional balance.
-These upcoming appointments are going to shape votes for years to come.
-And there is an active process for this right now.
-Nominations, basically just a letter and a resume, are due to the GAO by January 28,
+If you are tracking federal health policy, territory financing, or board governance,
+today's Deep Dive covers some essential knowledge.
+It really does.
+You are joining us to analyze public policy source documents prepared on January 2nd,
 2027.
-With the new appointments effective in May 2027.
+We have a very specific mission today.
+We need to understand precisely why the MACPAC board matters for Puerto Rico's Medicaid
+funding.
 Right.
-Which brings us directly to a situation where the board's makeup and its voting
-power intersect with a pretty urgent deadline, which is Puerto Rico's Medicaid funding.
+And exactly how this board is composed ahead of the upcoming January 28th nomination
+deadline.
+Because understanding the people who actually hold these seats is, well, just as important
+as understanding the policy itself.
+OK.
+Let's unpack this.
+To fully grasp the stakes for Puerto Rico, you first need to understand the structural
+mechanism of MACPAC itself.
 Right.
-Looking at the track record, MACPAC found back in June 2019 that Puerto Rico faced
-chronic underfunding.
-Yeah, and that was tied to their capped allotments and a 55% matching rate.
-And then in 2021, there was testimony on this and staff presented options for long
-term financing.
+So MACPAC stands for the Medicaid and CHIP Payment and Access Commission.
+And CHIP being the Children's Health Insurance Program.
+Exactly.
+It was established by Congress back in 2009 under CHIPRA, specifically under Section
+1900 of the Social Security Act.
+OK.
+So it's a statutory body.
+Yes.
+It operates as a nonpartisan legislative branch agency.
+Its primary statutory mandate is to advise Congress, the Secretary of Health and Human
+Services and the states on matters concerning Medicaid and CHIP policies.
+Just to advise, though.
+Yes.
+That is a crucial point regarding the limit of its authority.
+MACPAC advises.
+It does not direct the Centers for Medicare and Medicaid Services.
+Or CMS, as it's known.
+Wait, let me stop you there to clarify this for the listener.
+Sure.
+If MACPAC only gives advice and, you know, lacks the authority to bind CMS or direct
+any other agency to its decisions, what is the actual practical weight of one of
+their recorded votes?
+What's fascinating here is how the mechanism of the recorded vote operates in practice.
+How so?
+When the Commission issues formal recommendations, they do not just publish a consensus statement
+or general brief.
+They execute a member-by-member recorded vote.
+Oh, I see.
+This formally puts the Commission's position and every single individual member's stance
+on the official public record.
+So everyone knows exactly where each Commissioner stands.
+Exactly.
+Furthermore, before they take that vote, they are statutorily required to examine
+the federal and state budget consequences of the policy they are recommending.
+So it's a very deliberate, documented process.
+It is.
+Once that documented position is voted on, it is sent directly to Congress.
+This is primarily featured in the Commission's annual report, which is due by March 15 each year.
+And Congress pays attention to this?
+They do.
+These recorded votes carry significant legislative momentum.
+For example, in June 2014, the Commission recommended that Congress extend federal
+CHIP funding for a transition period of two additional years.
 Right.
-Here's where it gets really interesting.
-In all these materials, there is no voted territory recommendation found.
-None at all.
-Meanwhile, there's this massive funding cliff.
-H.R. 2290 moved the cliff date to December 31, 2027, though the signing date for
-that is unverified in our documents.
-But we know a significant reduction in the cap is coming.
-So they found chronic underfunding back in 2019, but there's still no formal
-voted recommendation.
-Why the disconnect?
-This raises an important question, really, because while Congress asked for a study
-and MACPAC provided the analysis, taking that formal step of a recorded vote, well,
-that's a deliberate decision.
+And that recommendation was successfully enacted into law.
+They made a similar recommendation in January 2017 to extend CHIP funding, which, again,
+was successfully enacted.
+Okay, so let's turn to what the Commission has formally documented regarding Puerto
+Rico and the territories.
+Let's do that.
+Looking at their June 2019 report, MACPAC's analysis found that Puerto Rico experiences
+quote, chronic underfunding.
+Yes, that was their specific finding.
+And the report tied this directly to the territory's capped allotment and its 55%
+federal matching rate.
+Let me probably explain how those two funding mechanisms interact for the listener.
+Go ahead.
+The matching rate means that for every eligible Medicaid expenditure, the federal government
+covers 55% of the cost.
+So Puerto Rico is responsible for the remaining 45%.
+Right, but the cap changes the equation entirely.
+Exactly.
+The capped allotment acts as a hard statutory ceiling.
+Once Puerto Rico's federal funding reaches that specific limit, federal assistance
+stops completely for the remainder of the fiscal year.
+And leaving the territory to cover all additional costs entirely on its own.
+Yes, which naturally leads to the chronic underfunding they identified.
+And this is not a new observation by any means.
+No, not at all.
+In March 2021, MACPAC's executive director provided testimony stating that the capped
+allotment and the 55% matching rate led to this underfunding.
+And then in September 2021, MACPAC staff presented considerations to the commissioners
+for long-term financing solutions.
+Yes, they did.
+Just recently, on December 17, 2026, the commission published a policy brief detailing
+Medicaid and CHIP financing in Puerto Rico.
+Yet, when you review this extensive record of analysis, testimony, and policy briefs,
+a specific gap emerges in the documents.
+What's the gap?
+There's no voted recommendation on record regarding territory funding caps or matching
+rates.
+Wow, okay.
+I think it is important to emphasize that gap.
+There is a distinct difference between staff publishing a brief or analyzing policy options
+and the board formally speaking to Congress through a member-by-member voted recommendation.
+A very distinct difference.
+One is informational and the other is a formal policy stance.
+That distinction is particularly relevant right now because Puerto Rico faces a temporary
+Medicaid funding cliff.
+Right, the funding cliff.
+And the exact date of this cliff has recently changed.
+The Health Care Extenders and Improvement Act, which is H.R. 2290, has been signed
+into law.
+Okay.
+Now, the exact signing date is not verified in the source materials, but the enrolled
+text is clear.
+What does the text say?
+Section 101 strikes the previous deadline of September 30, 2027, and inserts December
+31, 2027.
+Okay, so it pushes it back by three months.
+Yes.
+As a result, Puerto Rico's temporary increase to a 76% matching rate, as well as increased
+funding cap, is officially extended to that new December 31, 2027 date.
+So with Congress moving that cliff to December 31, 2027, the focus shifts directly to the
+entity responsible for producing formal policy recommendations.
+Which is the MACPAC board itself.
 Right.
-It rests entirely with the board members.
-Formalizing research is one thing, but formalizing a recommendation is a distinct
-voted action.
-As we wrap up this deep dive, we want to shift focus to what happens next and what
-you should monitor.
-Based on the public record, there are three open questions.
-Open question for the administration and GAO.
-How will the impending appointments by the comptroller general address the six terms
-expiring in April, 2027?
+If we want to understand how our recommendation might take shape before that deadline,
+we need to spend time analyzing exactly who holds these seats and the rules governing
+their appointment.
+We do, because the composition of the board is highly regulated.
+Let's transition to the board itself.
+The board is composed of exactly 17 members.
+And how do they get there?
+Are they elected?
+No.
+These commissioners are not elected, nor are they appointed by the president.
+Okay.
+Every single member is appointed by the Comptroller General of the United States.
+The Comptroller General?
+Yes, who serves as the head of the Government Accountability Office, or GAO.
+And they serve three-year stagger terms, meaning the entire board does not turn over
+at once.
+Right.
+Stagger terms ensure institutional continuity.
+But the Comptroller General can't just pick anybody, right?
+No.
+The Comptroller General cannot simply appoint anyone to fill a vacancy.
+The statute sets very precise membership requirements to guarantee a specific cross
+section of expertise.
+What kind of expertise?
+Well, for example, the board must include individuals with direct experience as enrollees
+in Medicaid or CHIP.
+Interesting.
+Parents or caregivers of enrollees.
+So the law explicitly requires the perspective of the people utilizing the system, not just
+those managing it.
+Exactly.
+The membership must also include nationally recognized experts in health finance, actuarial
+science and public health.
+That covers the technical side.
+Yes.
+And furthermore, it mandates the inclusion of current or former representatives of the
+state agencies that actually administer Medicaid and CHIP programs.
+Okay.
+So a fairly broad mix.
+Very broad.
+The law requires a broad mix of professions, deliberate balance between urban and rural
+representation and broad geographic representation across the board.
+Are there any rules preventing one particular industry from, you know, dominating the
+commission?
+Yes.
+There is a crucial rule regarding board composition.
+Providers cannot be a majority.
+Got it.
+This ensures that those delivering the care do not outnumber the other required
+perspectives.
+If we connect this to the bigger picture, the Comptroller General's upcoming appointments
+will shape formal recommendations for years to come.
+Absolutely.
+Because these are three-year terms, the individuals appointed to fill the current
+vacancies this spring will be the ones casting the recorded votes that advise
+Congress right up to and through Puerto Rico's December 2027 funding cliff.
+That timeline makes the current composition of the board highly relevant right now.
+Let's methodically review the 17 commissioners currently serving on the board.
+We should look at the leadership first.
+The leadership of the commission is directly designated by the Comptroller General.
+Okay.
+Who is at the helm?
+The chair is Verlon Johnson, MPA, Acentra Health, Olympia Fields, Illinois.
+And the vice chair?
+The vice chair is Robert Duncan, MBA, Connecticut Children's, Hartford, Prospect,
+Connecticut.
+Okay.
+Now let's examine the rest of the board by their staggered terms.
+We will read their details exactly as they are listed in the official source materials
+checked on January 2nd, 2027.
+Right.
+GAO's current nomination round is specifically filling six seats that have terms
+expiring in April 2027.
+And nominations for these six seats are due by January 28th, 2027.
+With the new appointments becoming effective in May 2027.
+The professional backgrounds vacating these seats represent important
+perspectives on the board.
+They really do.
+For instance, GAO's current nomination round will fill the seat of Doug Brown,
+who is a registered pharmacist.
+That is a key perspective to highlight.
+Let me go through the six commissioners with terms expiring in April 2027.
+Go ahead.
+Heidi L. Allen, PhD, MSW, Columbia University School of Social Work, New York, New York.
+Right.
+Doug Brown, RPh, MBA, registered pharmacist.
+Red Nucleus, Manakin-Sabot, Virginia.
+Again, that is the pharmacist seat that is expiring?
+Yes, exactly.
+Next is Robert Duncan, MBA, vice chair.
+Connecticut Children's, Hartford, Prospect, Connecticut.
+The vice chair.
+Then Verlon Johnson, MPA, chair.
+Acentra Health, Olympia Fields, Illinois.
+The chair is also expiring in April 2027.
+Correct.
+We also have John B. McCarthy, MPA, Speire Healthcare Strategies, Dublin, Ohio.
+Yes.
+And Michael Nardone, MPA, the Nardone Group, Philadelphia, Pennsylvania.
+So that is the group departing this spring.
+Moving to the next cohort, we have six commissioners with terms expiring in April 2028.
+You'll notice how these backgrounds align with the statutory requirements for clinical
+and financial expertise we discussed earlier.
+Let's read their details exactly.
+OK.
+Sonja L. Bjork, JD, Partnership HealthPlan of California, Berkeley, California.
+Jennifer L. Gerstorff, FSA, MAAA, actuary, Marsh, Seattle, Washington.
+There is the actuarial expertise?
+Right.
+Angelo P. Giardino, MD, PhD, MPH, the University of Utah, Salt Lake City, Utah.
+OK.
+April Hartman, MD, FAAP, pediatrician, Augusta University, Grovetown, Georgia.
+That brings a pediatric clinical perspective.
+Yes.
+Dennis Heaphy, MPH, MEd, MDiv, Massachusetts Disability Policy Consortium, Boston, Massachusetts.
+Right.
+And Anne Karl, JD, Manatt Health, Killington, Vermont.
+OK.
+This is the 2028 group.
+Finally, we have the most recently appointed cohort.
+There are five commissioners with terms expiring in April 2029.
+Let's read their details exactly.
+Let's hear them.
+Timothy Hill, MPA, Ellicott City, Maryland.
+Carolyn Ingram, MBA, Molina Healthcare, Incorporated, Santa Fe, New Mexico.
+OK.
+Patti Killingsworth, Imagine Pediatrics, Fairview, Tennessee.
+Right.
+Adrienne McFadden, MD, JD, Elevance Health, Tampa, Florida.
+Yes.
+Jami Snyder, MA, JSN Strategies, LLC, Santa Fe, New Mexico.
+When you review this complete list of 17 commissioners, a specific geographic reality
+becomes apparent regarding the board's current composition.
+What stands out to you?
+Well, the commissioners represent various sectors, health plans, universities, medical
+schools, consulting firms, a children's hospital, a disability policy group.
+Yes.
+A very diverse professional mix.
+However, none of the 17 commissioners list the location in Puerto Rico or any U.S. territory.
+That is correct.
+Every single listed location is within a state.
+Furthermore, if you look at the official bios, the page does not state whether any
+commissioner has Puerto Rico or territory experience.
+Right.
+That specific experience is simply not verified either way on the official public record.
+It isn't.
+Based on this list, how does the lack of a verified territory resident square
+with the statutes call for broad geographic representation?
+That is the central tension regarding the appointments.
+The statute clearly mandates broad geographic representation and a careful balance of urban
+and rural perspectives.
+Right alongside the required professional expertise.
+Exactly.
+However, how those specific geographic and professional requirements translate into
+the final selection of individuals is a decision executed solely by the Comptroller
+General during the appointment process.
+Which brings us to the open questions established by the public policy source documents.
+As you track this issue, keep these questions in mind.
+The first one involves the upcoming deadline.
+Yes.
+Open question for the administration and GAO, formulated strictly using the January 28
+nomination facts.
+Will the appointments effective in May 2027 reflect nominations received by the January
+28 deadline that address these specific statutory requirements?
+That is a critical question.
+Next.
 Open question for Congress.
-Will you ask the MACPAC board for a formal recommendation on territory financing, one
-the commissioners vote on, before Puerto Rico's Medicaid cliff moved to December
-31st, 2027?
+Will you ask the MACPAC board for a formal recommendation on territory financing when
+the commissioners vote on before Puerto Rico's Medicaid cliff moved to December 31, 2027?
+And the final question.
 Open question for the affected public, Medicaid enrollees, caregivers and community
 pharmacists.
 Will the perspectives the statute calls for be part of the nominations GAO receives
-by January 28th?
-Keep listening to the Health Care Paradox.
+by January 28?
+Keep listening to The Healthcare Paradox.
 Find us on Spotify, Apple Podcasts, Amazon Music, iHeartRadio and YouTube, wherever
 you get your podcasts.
-The Health Care Paradox starts now.
+The Healthcare Paradox starts now.
